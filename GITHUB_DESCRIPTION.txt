@@ -1,0 +1,5 @@
+English:
+Safe Windows cleanup CLI with interactive menus, automated modes, dry-run analysis, logs, and smart safeguards.
+
+Portugues:
+Ferramenta CLI segura para limpeza do Windows, com menu interativo, modos automatizados, simulacao, logs e protecoes inteligentes.
